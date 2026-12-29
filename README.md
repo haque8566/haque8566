@@ -56,11 +56,10 @@
 ## 🧩 LeetCode Journey
 
 <p align="center">
-  <a href="https://leetcode.com/u/Md_Inzamamul_haque">
-    <img src="https://leetcard.jacoblin.cool/haque8566?theme=dark&font=baloo" alt="LeetCode Statistics"/>
+  <a href="https://leetcode.com/u/Md_Inzamamul_haque/">
+    <img src="https://leetcard.jacoblin.cool/Md_Inzamamul_haque?theme=dark&font=baloo" alt="LeetCode Statistics"/>
   </a>
 </p>
-
 ---
 
 ## 🌐 Connect With Me
