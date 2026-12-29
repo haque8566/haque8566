@@ -47,8 +47,10 @@
 
 ## 💻 Most Used Languages
 
+## 💻 Most Used Languages
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=haque8566&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=haque8566&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 </p>
 
 ---
@@ -60,7 +62,7 @@
     <img src="https://leetcard.jacoblin.cool/Md_Inzamamul_haque?theme=dark&font=baloo" alt="LeetCode Statistics"/>
   </a>
 </p>
----
+
 
 ## 🌐 Connect With Me
 
