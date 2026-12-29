@@ -39,18 +39,16 @@
 
 \<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=haque8566&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=haque8566\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="170" alt="GitHub Stats"/> \</p>
 
-### 💻 Most Used Languages
+### 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=haque8566&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=haque8566\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
-\</p>
-
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=haque8566&show_icons=true&theme=tokyonight" height="170" alt="GitHub Stats"/>
 </p>
 
 ### 💻 Most Used Languages
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=haque8566&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=haque8566&layout=compact&theme=tokyonight" height="170" alt="Top Languages"/>
 </p>
 
 ### 🤝 Connect With Me
