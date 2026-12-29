@@ -37,7 +37,7 @@
 | 🧠 CodeAtlas | Code Learning & Explanation Platform |
 | 🎓 Friends English Academy | Educational Website |
 
----
+
 
 ## 📊 GitHub Statistics
 
