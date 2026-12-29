@@ -88,4 +88,6 @@
 <p align="center">
   <i>Keep Learning | Keep Building | Keep Growing 🚀</i>
 </p>
-isme jo h boh sab dono liye ke bich me aa rahah to har heading ke niche ek line ho or thora attractive karo or bahi thora beatiful banao
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:1A1B27&height=100&section=footer" width="100%"/>
+</p>
