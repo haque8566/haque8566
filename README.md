@@ -42,16 +42,17 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=haque8566&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Stats"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=haque8566&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Stats"/>
 </p>
 
-## 💻 Most Used Languages
+---
 
 ## 💻 Most Used Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=haque8566&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=haque8566&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most Used Languages"/>
 </p>
+
 
 ---
 
