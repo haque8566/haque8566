@@ -57,7 +57,7 @@
 
 <p align="center">
   <a href="https://leetcode.com/u/Md_Inzamamul_haque">
-    <img src="https://leetcard.jacoblin.cool/haque8566?theme=dark&font=baloo&ext=heatmap" alt="LeetCode Stats"/>
+    <img src="https://leetcard.jacoblin.cool/haque8566?theme=dark&font=baloo" alt="LeetCode Statistics"/>
   </a>
 </p>
 
