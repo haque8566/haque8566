@@ -37,22 +37,12 @@
 | 🧠 CodeAtlas | Code Learning & Explanation Platform |
 | 🎓 Friends English Academy | Educational Website |
 
-
-
-## 📊 GitHub Statistics
+## 📊 GitHub Statistics & Languages
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=haque8566&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Stats"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=haque8566&show_icons=true&theme=tokyonight&hide_border=true" width="49%" height="170" alt="GitHub Stats"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=haque8566&layout=compact&theme=tokyonight&hide_border=true" width="49%" height="170" alt="Most Used Languages"/>
 </p>
-
----
-
-## 💻 Most Used Languages
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=haque8566&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most Used Languages"/>
-</p>
-
 
 ---
 
