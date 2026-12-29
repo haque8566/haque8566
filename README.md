@@ -1,12 +1,12 @@
-\<h1 align="center">Hi 👋, I'm Md Inzamamul Haque\</h1>
+<h1 align="center">Hi 👋, I'm Md Inzamamul Haque</h1>
 
-\<h3 align="center">💻 Full Stack Developer | MERN Stack Developer | C++ & DSA Enthusiast\</h3>
+<h3 align="center">💻 Full Stack Developer | MERN Stack Developer | C++ & DSA Enthusiast\</h3>
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full+Stack+Web+Developer;MERN+Stack+Developer;C%2B%2B+Programmer;DSA+Enthusiast;Building+Real+World+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Web+Developer;MERN+Stack+Developer;C%2B%2B+Programmer;DSA+Enthusiast;Building+Real+World+Projects)" alt="Typing SVG"/>
-\</p>
+</p>
 
----
+
 
 ## 👨‍💻 About Me
 
@@ -18,13 +18,13 @@
 - 🎯 Interested in Open Source and Software Development.
 - ⚡ Believe in learning by building projects.
 
----
+
 
 ## 🛠️ Tech Stack & Tools
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=c,cpp,html,css,js,react,nodejs,express,mongodb,mysql,git,github,vscode](https://skillicons.dev/icons?i=c,cpp,html,css,js,react,nodejs,express,mongodb,mysql,git,github,vscode)" alt="Tech Stack"/> \</p>
+<p align="center">   <img src="[https://skillicons.dev/icons?i=c,cpp,html,css,js,react,nodejs,express,mongodb,mysql,git,github,vscode](https://skillicons.dev/icons?i=c,cpp,html,css,js,react,nodejs,express,mongodb,mysql,git,github,vscode)" alt="Tech Stack"/> \</p>
 
----
+
 
 ## 🚀 My Projects
 
