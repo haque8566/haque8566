@@ -70,7 +70,7 @@
 </p>
 
 <p align="center">
-  <a href="https://inzamam-portfolio-64tr.onrender.com">
+  <a href="https://inzamam-portfolio-64tr.onrender.com/">
     🌐 Visit My Portfolio
   </a>
 </p>
